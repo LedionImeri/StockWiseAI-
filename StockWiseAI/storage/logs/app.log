@@ -1,0 +1,11 @@
+[2026-12-18 16:03:21] ERROR: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'lines,
+            COALESCE(SUM(CASE WHEN m.quantity > 0 THEN m.quantity END)...' at line 1 {"file":"C:\\xamp3\\htdocs\\StockWiseAI\\app\\core\\Database.php","line":37}
+[2026-12-18 16:03:21] ERROR: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'lines,
+            COALESCE(SUM(CASE WHEN m.quantity > 0 THEN m.quantity END)...' at line 1 {"file":"C:\\xamp3\\htdocs\\StockWiseAI\\app\\core\\Database.php","line":37}
+[2026-12-18 16:03:21] ERROR: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'lines, SUM(ABS(quantity)) AS units, SUM(ABS(quantity) * COALESCE(unit_cost, 0...' at line 1 {"file":"C:\\xamp3\\htdocs\\StockWiseAI\\app\\core\\Database.php","line":37}
+[2026-12-18 16:04:39] INFO: Demo data reset {"user":1}
+[2026-12-18 16:04:50] INFO: Demo data reset {"user":1}
+[2026-12-18 16:07:33] INFO: Demo data reset {"user":0}
+[2026-12-18 16:14:14] INFO: Demo data reset {"user":1}
+[2026-12-18 16:22:53] INFO: Demo data reset {"user":1}
+[2026-12-18 16:29:58] INFO: Demo data reset {"user":1}

@@ -1,0 +1,1 @@
+[18-Dec-2026 16:04:38 Europe/Tirane] PHP Warning:  session_regenerate_id(): Session ID cannot be regenerated when there is no active session in C:\xamp3\htdocs\StockWiseAI\app\core\Session.php on line 46
